@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <strong>万灯版 1.1.0</strong>　·　魂类动作角色扮演　·　单人离线　·　简体中文　·　键鼠与手柄　·　<a href="https://github.com/Ma-Jt/tidegrave/releases/tag/v1.1.0">查看两个发行包</a>
+  <a href="https://github.com/Ma-Jt/tidegrave/releases/download/v1.1.0/Tidegrave-v1.1.0-macOS-Apple-Silicon.zip"><strong>下载 Mac M 系列版 · 921 MiB</strong></a>　／　<a href="https://github.com/Ma-Jt/tidegrave/releases/download/v1.1.0/Tidegrave-v1.1.0-Windows-x64.zip"><strong>下载 Windows x64 版 · 885 MiB</strong></a><br>
+  <sub><a href="https://github.com/Ma-Jt/tidegrave/releases/tag/v1.1.0">万灯版 1.1.0</a>　·　魂类动作角色扮演　·　单人离线　·　简体中文　·　键鼠与手柄</sub>
 </p>
 
 <p align="center"><strong>《潮骨》是我的心血之作。</strong></p>
